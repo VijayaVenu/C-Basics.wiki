@@ -30,3 +30,16 @@ try on two data types while inherting
 class caluclator<t> : Icalucaltore<T> where T:int - this works 
 
 class caluclator<t> : Icalucaltore<T> where T:int , double - try this
+
+26/12/2018:
+Array and ArrayList
+Why array only with value type.
+Differnce between dictorya and key value pair.
+how is arraylist stored in memeory 
+lifo and fifo types in c#
+Repository generic pattern
+Delegates
+refeclection
+
+
+domian driven design by eric evans
