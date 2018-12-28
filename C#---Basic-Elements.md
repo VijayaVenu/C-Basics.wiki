@@ -39,7 +39,19 @@ how is arraylist stored in memeory
 lifo and fifo types in c#
 Repository generic pattern
 Delegates
-refeclection
+reflection
 
 
 domian driven design by eric evans
+
+28/12/2018
+func<T1,T2> T1 = is input , T2 is output . Func can take 0-16 parameters . Func has always have return values.
+ 
+Action<T1> just has input , never has return value. 
+
+Delegate ()
+
+Predicate  always return true or false as it predicts if we can do or not.
+
+keywords : voilatile , internal , extern , yield , readonly , const , sealed .
+
