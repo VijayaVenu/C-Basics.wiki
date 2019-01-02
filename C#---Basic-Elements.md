@@ -55,3 +55,11 @@ Predicate  always return true or false as it predicts if we can do or not.
 
 keywords : voilatile , internal , extern , yield , readonly , const , sealed .
 
+02/01/2019
+
+Refelection:
+
+We have employee class and it has 5 properties and its exposed using service , but 5 properties are not known to the outside work. Using reflection we can retrieve the properties by using obj.propertyinfo so this is how we use reflection one of the example. 
+
+objects fully qualified names and getting the assembly names and other details are retrieved using the reflection. its one kind of example . We have to do a work on this by creating the class and make its object and try to see what are the information you can retrieve using reflection 
+
